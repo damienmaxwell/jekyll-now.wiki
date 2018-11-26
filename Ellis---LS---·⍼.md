@@ -1,4 +1,6 @@
-_Mirrored from [this ipfs snapshot](https://ipfs.io/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Ellis_(sigil).html), originally from Wikipedia, but taken down. _
+_Mirrored from [this ipfs snapshot](https://ipfs.io/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Ellis_(sigil).html), originally from Wikipedia, but taken down._
+
+<img alt="linking-sigil" src="https://damienmaxwell.github.io/images/linking-sigil.png" width="200"/>
 
 ## Ellis (sigil)
 **The Linking Sigil**, abbreviated as "·⍼", “LS,” and called “Ellis,” is a [sigil](https://en.wikipedia.org/wiki/Sigil_(magic)), (/ˈsɪdʒəl/; pl. sigilla or sigils; from Latin sigillum "seal") a symbol used in magic, particularly [chaos magic](https://en.wikipedia.org/wiki/Chaos_magic). It was developed around 2004 to link locations believed to be imbued with magical power and create a network of energy that can be accessible and harnessed by magical practitioners of any paradigm.[1] The Linking Sigil was later used in the "Assault on Reality" by a group of individuals, to rebel against, protest, and awaken those who are a part of the "consensus reality," and it is still used by practitioners for this purpose.[2] The symbol is often found within artwork and seen as graffiti.
@@ -38,10 +40,10 @@ As the Linking Sigil grew, many magical practitioners began to detect the format
 
 ## References
 1. 1 2 3 4 5 6 7 8 9 10 11 "http://dkmu.org/texts/category/2-general?download=5%3Aellis-the-assault-on-reality". Dkmu.org. Domus Kaotica-Marauder Underground (DKMU). Retrieved October 29, 2016. External link in |title= (help)
-2. 1 2 Frater Isla (July 25, 2013). "DKMU's Assault on Reality and the Ellis Sigil". Disinfo.com. Retrieved October 29. 2016. Check date values in: |access-date= (help)
+2. 1 2 Frater Isla (July 25, 2013). "[DKMU's Assault on Reality and the Ellis Sigil](https://web.archive.org/web/20171219233321/http://disinfo.com/2013/07/dkmus-assault-on-reality-and-the-ellis-sigil/)". Disinfo.com. Retrieved October 29. 2016. Check date values in: |access-date= (help)
 3. 1 2 3 4 DKMU (Unknown). The Assault on Reality: The Field Manual for the Strange Psyche. pp. 64–91. Check date values in: |date= (help)
-4. ↑ "DKMU". DKMU. Retrieved October 25, 2016.
-5. 1 2 "Linking Sigil Theory". Occultforum.org. July 13, 2008. Retrieved October 25, 2016. |first1= missing |last1= in Authors list (help)
-6. 1 2 "Introduction to LS (Ellis) Linking Sigil". Youtube. Learning Annex. April 12, 2016. Retrieved October 25, 2016. |first1= missing |last1= in Authors list (help)
+4. ↑ "[DKMU](www.dkmu.org)". DKMU. Retrieved October 25, 2016.
+5. 1 2 "[Linking Sigil Theory](http://www.occultforum.org/forum/viewtopic.php?f=9&t=22130)". Occultforum.org. July 13, 2008. Retrieved October 25, 2016. |first1= missing |last1= in Authors list (help)
+6. 1 2 "[Introduction to LS (Ellis) Linking Sigil](https://www.youtube.com/watch?v=A99sTPY5bK0)". Youtube. Learning Annex. April 12, 2016. Retrieved October 25, 2016. |first1= missing |last1= in Authors list (help)
 7. 1 2 Liber LS: Volume 2. CreateSpace Independent Publishing Platform. 2016. p. 262. ISBN 1534860967. The Linking Sigil does not need to be visible to work, it only needs to be present. Rocks, coins, or even slips of paper with the Linking sigil can be hidden at any location! |first1= missing |last1= in Authors list (help)
 8. ↑ Liber Sigillum. CreateSpace Independent Publishing Platform. 2016. ISBN 153553995X. |first1= missing |last1= in Authors list (help)
