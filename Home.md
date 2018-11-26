@@ -1,1 +1,3 @@
-Welcome to the damienmaxwell.github.io wiki!
+# ·⍼
+
+Welcome to Mag-o-Blag Wiki! Useful for wiki'ing, and stuff.
